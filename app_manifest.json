@@ -20,7 +20,7 @@
         "min_required_version": "3.0.0.0",
         "client_download_url_minor": "https://github.com/nanhezzb/A2Tools/releases/latest",
         "client_download_url_main": "https://www.kdocs.cn/l/cf9KkRNTpqhb",
-        "changelog": "* 3.0.0.0 更新日志 *\r\n新增功能：3.0 Beta 版本正式发布。",
+        "changelog": "* 3.0.5.0 更新日志 *\r\n新增功能：深渊下层可以选择探险 - BOSS 进行自动寻路挂机。",
         "file_timestamp": 1795643943
     }
 }
